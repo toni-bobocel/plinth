@@ -25,7 +25,7 @@
     "@opentelemetry/instrumentation-pino": "^0.71.0",
     "@opentelemetry/sdk-node": "^0.301.2",
     "@plinth/db": "workspace:*",
-    "hono": "^4.13.21",
+    "hono": "^4.13.23",
     "import-in-the-middle": "3.6.0",
     "kysely": "^0.29.9",
     "pino": "^10.4.0",
